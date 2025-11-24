@@ -1,0 +1,90 @@
+.match-card {
+    background: var(--color-dark-gray);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: var(--transition-medium);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.match-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    border-color: var(--color-primary-red);
+}
+
+.match-card-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.match-category {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 4px 12px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.match-card-content {
+    padding: 24px;
+}
+
+.match-date-time {
+    font-size: 12px;
+    color: var(--color-primary-yellow);
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.match-opponent {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.match-venue {
+    font-size: 14px;
+    color: var(--color-text-gray);
+    margin-bottom: 24px;
+}
+
+.match-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+}
+
+.match-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+
+.btn-buy {
+    background: white;
+    color: black;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    transition: var(--transition-fast);
+}
+
+.btn-buy:hover {
+    background: var(--color-primary-yellow);
+    transform: scale(1.05);
+}

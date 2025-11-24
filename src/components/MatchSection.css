@@ -1,0 +1,147 @@
+.match-section {
+    background-color: var(--color-light-gray);
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.match-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.match-card {
+    background-color: var(--color-white);
+    border-radius: 4px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.card-header h3 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-dark-gray);
+}
+
+.link-arrow {
+    font-size: 0.8rem;
+    color: var(--color-primary-red);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 600;
+}
+
+.match-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.team {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.team img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.team span {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.score-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1.5;
+}
+
+.match-date-small {
+    font-size: 0.8rem;
+    color: var(--color-text-gray);
+    text-transform: lowercase;
+}
+
+.score {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.time-large {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.btn-match-center {
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    background-color: #8B0000;
+    color: var(--color-white);
+    transition: background-color var(--transition-fast);
+    width: 100%;
+    text-align: center;
+}
+
+.btn-match-center.filled {
+    background-color: #8B0000;
+}
+
+.btn-match-center:hover {
+    background-color: var(--color-black);
+}
+
+.trophy-icon {
+    margin-bottom: 1rem;
+}
+
+.pagination-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 2rem;
+}
+
+.dot {
+    width: 30px;
+    height: 4px;
+    background-color: #ddd;
+    border-radius: 2px;
+}
+
+.dot.active {
+    background-color: #aaa;
+}
+
+.dot.red {
+    background-color: var(--color-primary-red);
+}

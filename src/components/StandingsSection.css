@@ -1,0 +1,105 @@
+.standings-section {
+    background-color: var(--color-light-gray);
+}
+
+.standings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 2rem;
+}
+
+.standings-card {
+    background-color: var(--color-white);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.standings-header {
+    margin-bottom: 1.5rem;
+}
+
+.standings-header h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-black);
+}
+
+.standings-tabs {
+    display: flex;
+    gap: 2rem;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 1.5rem;
+}
+
+.tab {
+    padding-bottom: 0.75rem;
+    font-weight: 600;
+    color: var(--color-text-gray);
+    border-bottom: 2px solid transparent;
+    transition: all var(--transition-fast);
+}
+
+.tab.active {
+    color: var(--color-primary-red);
+    border-bottom-color: var(--color-primary-red);
+}
+
+.tab:hover {
+    color: var(--color-primary-red);
+}
+
+.standings-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.standings-table th {
+    text-align: left;
+    padding: 0.75rem 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--color-black);
+}
+
+.th-k,
+.th-diff,
+.th-p,
+.td-k,
+.td-diff,
+.td-p {
+    text-align: center !important;
+    width: 40px;
+}
+
+.standings-table td {
+    padding: 0.75rem 0.5rem;
+    border-bottom: 1px solid #f5f5f5;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.td-rank {
+    width: 30px;
+    color: var(--color-text-gray);
+}
+
+.team-cell {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.team-cell img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.highlight-row {
+    background-color: rgba(227, 16, 25, 0.05);
+}
+
+.highlight-row td {
+    color: var(--color-black);
+}
