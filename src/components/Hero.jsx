@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import './Hero.css';
 
@@ -29,9 +30,9 @@ const Hero = () => {
 
                     <div className="hero-cta">
                         <h2>{t.hero.buyTicket}</h2>
-                        <a href="#" className="btn-primary">
+                        <Link to="/tickets" className="btn-primary">
                             {t.hero.cta} <ArrowRight size={16} />
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </div>

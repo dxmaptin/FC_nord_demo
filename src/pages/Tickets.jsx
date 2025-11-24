@@ -21,6 +21,9 @@ const Tickets = () => {
                     gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
                     gap: '30px'
                 }}>
+                    {/* --- PASTE YOUR SDK CODE HERE --- */}
+                    {/* If you want to replace the existing matches, delete the code below this line */}
+
                     {matches.map(match => (
                         <MatchCard key={match.id} match={match} />
                     ))}
