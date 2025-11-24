@@ -1,3 +1,5 @@
+'use client';
+
 import { ArrowRight, Tv } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import './VideoSection.css';

@@ -1,3 +1,5 @@
+'use client';
+
 import { createContext, useState, useContext } from 'react';
 import { da } from '../locales/da';
 import { en } from '../locales/en';

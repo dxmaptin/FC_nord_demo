@@ -1,3 +1,5 @@
+'use client';
+
 import { Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import './Footer.css';
