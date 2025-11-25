@@ -1,3 +1,5 @@
+'use client';
+
 import { ArrowRight, Trophy } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import './MatchSection.css';
